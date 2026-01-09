@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>gallern — Responsive Image Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>gallern</h1>
+    <p class="subtitle">Responsive gallery with filters, hover effects, and lightbox</p>
+  </header>
+
+  <section class="controls">
+    <div class="category-filter">
+      <button class="filter-btn active" data-cat="all">All</button>
+      <button class="filter-btn" data-cat="nature">Nature</button>
+      <button class="filter-btn" data-cat="city">City</button>
+      <button class="filter-btn" data-cat="people">People</button>
+    </div>
+
+    <div class="image-filters">
+      <label for="filterSelect">Filter:</label>
+      <select id="filterSelect" aria-label="Image filter">
+        <option value="none">None</option>
+        <option value="grayscale">Grayscale</option>
+        <option value="sepia">Sepia</option>
+        <option value="contrast">High Contrast</option>
+      </select>
+    </div>
+  </section>
+
+  <main class="gallery" id="gallery">
+    <!-- Each item has data-category attribute -->
+    <figure class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/id/1015/800/600" alt="Mountain view"/>
+      <figcaption>Mountain</figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/id/1025/800/600" alt="City skyline"/>
+      <figcaption>City</figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="people">
+      <img src="https://picsum.photos/id/1005/800/600" alt="Portrait"/>
+      <figcaption>Portrait</figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/id/1011/800/600" alt="Forest"/>
+      <figcaption>Forest</figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/id/1043/800/600" alt="Bridge"/>
+      <figcaption>Bridge</figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="people">
+      <img src="https://picsum.photos/id/1001/800/600" alt="Smiling person"/>
+      <figcaption>Smile</figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature">
+      <img src="https://picsum.photos/id/1020/800/600" alt="Lake"/>
+      <figcaption>Lake</figcaption>
+    </figure>
+
+    <figure class="gallery-item" data-category="city">
+      <img src="https://picsum.photos/id/1060/800/600" alt="Street"/>
+      <figcaption>Street</figcaption>
+    </figure>
+  </main>
+
+  <!-- Lightbox modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">✕</button>
+    <button class="lb-prev" aria-label="Previous">◀</button>
+    <div class="lb-content">
+      <img src="" alt="" />
+      <p class="lb-caption"></p>
+    </div>
+    <button class="lb-next" aria-label="Next">▶</button>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
